@@ -1,0 +1,142 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  font-size: 0.938rem;
+  background-color: hsl(233, 47%, 7%);
+  color: hsla(0, 0%, 100%, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: hsl(244, 37%, 16%);
+  width: 1110px;
+  height: 446px;
+  border-radius: 9px;
+  margin: 0 auto;
+}
+
+.left-container {
+  width: 50%;
+  padding-top: 0rem;
+  padding-left: 4.5rem;
+  padding-right: 4rem;
+  margin: 0 auto;
+}
+
+.left-container h1 {
+  font-size: 2.3rem;
+  width: 95%;
+  font-weight: 700;
+  color: hsl(0, 0%, 100%);
+  margin-bottom: 1.8rem;
+  line-height: 1.3;
+}
+
+.left-container .header-span {
+  color: hsl(277, 64%, 61%);
+}
+
+.left-container p {
+  color: hsla(0, 0%, 100%, 0.6);
+  line-height: 1.6;
+  width: 85%;
+  margin-bottom: 4rem;
+}
+
+.stat-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 80%;
+}
+
+.stat-container h2 {
+  font-size: 1.5rem;
+  color: hsl(0, 0%, 100%);
+  font-weight: 700;
+  margin-bottom: 0.313rem;
+}
+
+.stat-container span {
+  font-family: "Lexend Deca", sans-serif;
+  text-transform: uppercase;
+  color: hsla(0, 0%, 100%, 0.6);
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+}
+
+.right-container {
+  width: 50%;
+  height: 446px;
+  background:
+    linear-gradient(rgba(117, 63, 149, 0.6), rgba(117, 63, 149, 0.6)),
+    url(./images/image-header-desktop.jpg) no-repeat center center/cover;
+  border-radius: 0 8px 8px 0;
+}
+
+@media (max-width: 430px) {
+  .container {
+    flex-direction: column-reverse;
+    width: 90%;
+    height: auto;
+    margin: 1rem auto;
+  }
+
+  .right-container {
+    width: 100%;
+    height: 350px;
+    border-radius: 8px 8px 0 0;
+    background:
+      linear-gradient(rgba(117, 63, 149, 0.6), rgba(117, 63, 149, 0.6)),
+      url(./images/image-header-mobile.jpg) no-repeat center center/cover;
+  }
+
+  .left-container {
+    width: 100%;
+    text-align: center;
+    padding-top: 2.5rem;
+    padding-inline: 1rem;
+  }
+
+  .left-container h1 {
+    width: 85%;
+    font-size: 2rem;
+    margin-inline: auto;
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+
+  .left-container p {
+    width: 75%;
+    margin-inline: auto;
+    margin-bottom: 2.5rem;
+  }
+
+  .stat-container {
+    flex-direction: column;
+    margin-inline: auto;
+    row-gap: 1.5rem;
+    width: 100%;
+    padding-bottom: 1.7rem;
+  }
+}
+
+@media (max-width:375px){
+  .left-container p{
+    width: 70%;
+  }
+}
